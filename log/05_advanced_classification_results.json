@@ -1,0 +1,35 @@
+{
+  "Task1_SurgePrediction": {
+    "accuracy": 0.8975672215108835,
+    "f1_score": 0.8443579766536965,
+    "description": "\u6839\u64da\u6b77\u53f2\u4eba\u6d41\u9810\u6e2c\u4e0b\u4e00\u6642\u6bb5\u662f\u5426\u767c\u751f\u7206\u91cf"
+  },
+  "Task2_LocationClustering": {
+    "n_clusters": 3,
+    "cluster_names": [
+      "Transit Hub",
+      "Residential",
+      "Residential"
+    ],
+    "description": "\u6839\u64da24\u5c0f\u6642\u4eba\u6d41\u6a21\u5f0f\u5c0d\u5730\u9ede\u9032\u884c\u529f\u80fd\u5206\u985e"
+  },
+  "Task3_MultiLabel": {
+    "period_accuracy": 1.0,
+    "daytype_accuracy": 0.7555555555555555,
+    "intensity_accuracy": 0.9333333333333333,
+    "joint_accuracy": 0.7185185185185186,
+    "description": "\u540c\u6642\u9810\u6e2c\u6642\u6bb5\u3001\u65e5\u671f\u985e\u578b\u548c\u4eba\u6d41\u5f37\u5ea6"
+  },
+  "Task4_SpatioTemporal": {
+    "accuracy": 0.6982456140350877,
+    "n_classes": 5,
+    "class_names": [
+      "Stable",
+      "Rising",
+      "Falling",
+      "Concentrating",
+      "Dispersing"
+    ],
+    "description": "\u7d50\u5408\u6642\u9593\u5e8f\u5217\u548c\u7a7a\u9593\u4fe1\u606f\u9810\u6e2c\u5340\u57df\u72c0\u614b\u8b8a\u5316"
+  }
+}

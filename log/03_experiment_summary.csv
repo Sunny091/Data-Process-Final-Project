@@ -1,0 +1,5 @@
+Experiment,Best_Value,Best_RMSE
+Sequence Length,24,15.894284039769714
+LSTM Units,128,13.075688565426908
+Number of Layers,2,14.793316540809062
+Activation Function,relu,13.777097760975192
